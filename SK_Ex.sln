@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ex1_HelloSemanticKernel", "ex1_HelloSemanticKernel\ex1_HelloSemanticKernel.csproj", "{F76D4513-E1DB-4EE1-AF66-516046F0405B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ex2_ChatHistory", "ex2_ChatHistory\ex2_ChatHistory.csproj", "{9311DF45-71A0-4E6F-9296-1CE69BE3FAD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ex3_Embeddings", "ex3_Embeddings\ex3_Embeddings.csproj", "{756192A7-F877-4624-92FA-F678923150F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F76D4513-E1DB-4EE1-AF66-516046F0405B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F76D4513-E1DB-4EE1-AF66-516046F0405B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F76D4513-E1DB-4EE1-AF66-516046F0405B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F76D4513-E1DB-4EE1-AF66-516046F0405B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9311DF45-71A0-4E6F-9296-1CE69BE3FAD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9311DF45-71A0-4E6F-9296-1CE69BE3FAD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9311DF45-71A0-4E6F-9296-1CE69BE3FAD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9311DF45-71A0-4E6F-9296-1CE69BE3FAD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{756192A7-F877-4624-92FA-F678923150F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{756192A7-F877-4624-92FA-F678923150F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{756192A7-F877-4624-92FA-F678923150F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{756192A7-F877-4624-92FA-F678923150F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
